@@ -15,7 +15,7 @@
     "csv-writer": "^1.6.0",
     "dateformat": "^5.0.3",
     "dotenv": "^16.0.2",
-    "fastify": "^4.6.0",
+    "fastify": "^5.7.4",
     "fs": "^0.0.1-security",
     "json2csv": "^5.0.7",
     "lodash": "^4.17.21",
